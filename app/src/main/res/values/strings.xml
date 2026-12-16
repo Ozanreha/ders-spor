@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study &amp; Gym</string>
+
+    <!-- Navigation -->
+    <string name="nav_study">Study</string>
+    <string name="nav_gym">Gym</string>
+    <string name="nav_settings">Settings</string>
+    <string name="tab_schedule">Schedule</string>
+    <string name="tab_study">Study</string>
+    <string name="tab_deadlines">Exams</string>
+    <string name="tab_todos">To-do</string>
+    <string name="tab_plan">Plan</string>
+    <string name="tab_workout">Workout</string>
+    <string name="tab_progress">Progress</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="add">Add</string>
+    <string name="close">Close</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="date">Date</string>
+    <string name="time">Time</string>
+    <string name="title">Title</string>
+    <string name="color">Color</string>
+    <string name="minutes">Minutes</string>
+    <string name="dur_m">%1$d min</string>
+    <string name="dur_h">%1$d h</string>
+    <string name="dur_hm">%1$d h %2$d min</string>
+    <string name="error_generic">Something went wrong</string>
+
+    <!-- Courses and schedule -->
+    <string name="courses">Courses</string>
+    <string name="add_course">Add course</string>
+    <string name="edit_course">Edit course</string>
+    <string name="course_name">Course name</string>
+    <string name="pick_course">Choose a course</string>
+    <string name="no_course">No course</string>
+    <string name="deleted_course">Deleted course</string>
+    <string name="hint_add_course_first">Add your courses first (Schedule tab, \"Add course\").</string>
+    <string name="confirm_delete_course">Delete \"%1$s\"? Its class times will be removed too. Study records are kept.</string>
+    <string name="add_class">Add class</string>
+    <string name="edit_class">Edit class</string>
+    <string name="no_classes">No classes</string>
+    <string name="start_time">Start</string>
+    <string name="end_time">End</string>
+    <string name="room">Room (optional)</string>
+
+    <!-- Study -->
+    <string name="study_timer">Study timer</string>
+    <string name="pomodoro_label">Pomodoro (%1$d min)</string>
+    <string name="stopwatch">Stopwatch</string>
+    <string name="start">Start</string>
+    <string name="phase_work">Focus</string>
+    <string name="phase_break">Break</string>
+    <string name="finish_and_save">Finish and save</string>
+    <string name="skip_break">Skip break</string>
+    <string name="pomodoro_hint">You will get a notification when the time is up, even if the app is closed.</string>
+    <string name="this_week">This week</string>
+    <string name="total_this_week">Total: %1$s</string>
+    <string name="add_manually">Add manually</string>
+    <string name="add_session">Add study session</string>
+    <string name="recent_sessions">Recent sessions</string>
+    <string name="no_sessions">No study sessions yet.</string>
+
+    <!-- Exams and homework -->
+    <string name="exam">Exam</string>
+    <string name="homework">Homework</string>
+    <string name="add_deadline">Add exam / homework</string>
+    <string name="edit_deadline">Edit</string>
+    <string name="deadline_title_hint">e.g. Final, Lab report 3</string>
+    <string name="add_time">Add time</string>
+    <string name="no_deadlines">No exams or homework yet. Tap + to add one.</string>
+    <string name="completed">Completed</string>
+    <string name="done">Done</string>
+    <string name="overdue">Overdue</string>
+    <string name="days_left">%1$d days</string>
+
+    <!-- To-do -->
+    <string name="previous_day">Previous day</string>
+    <string name="next_day">Next day</string>
+    <string name="todo_placeholder">What will you study?</string>
+    <string name="no_todos">Nothing planned for this day.</string>
+    <string name="move_to_next_day">Move unfinished items to the next day</string>
+
+    <!-- Gym: plan -->
+    <string name="plan_hint">Tap a day to plan it. Days without a plan are rest days.</string>
+    <string name="rest_day">Rest day</string>
+    <string name="rest_day_info">Leave empty to make this a rest day.</string>
+    <string name="workout_title">Workout name</string>
+    <string name="workout_title_hint">e.g. Chest &amp; triceps</string>
+    <string name="exercise">Exercise</string>
+    <string name="exercise_hint">e.g. Bench press</string>
+    <string name="sets">Sets</string>
+    <string name="reps">Reps</string>
+    <string name="kg">kg</string>
+    <string name="kg_value">%1$s kg</string>
+    <string name="add_exercise">Add exercise</string>
+
+    <!-- Gym: workout -->
+    <string name="workout">Workout</string>
+    <string name="todays_workout">Today\'s workout</string>
+    <string name="no_plan_today">No workout planned for today.</string>
+    <string name="start_workout">Start workout</string>
+    <string name="start_free_workout">Start a free workout</string>
+    <string name="free_workout">Free workout</string>
+    <string name="no_exercises_yet">No exercises yet. Add one below.</string>
+    <string name="add_set">Add set</string>
+    <string name="delete_set">Delete set</string>
+    <string name="delete_workout">Delete workout</string>
+    <string name="confirm_delete_workout">Delete this workout record?</string>
+    <string name="summary_line">%1$d exercises · %2$d sets · %3$s kg volume</string>
+    <string name="history">History</string>
+    <string name="no_history">No past workouts yet.</string>
+    <string name="sets_count">%1$d sets</string>
+
+    <!-- Gym: progress -->
+    <string name="streak">Streak</string>
+    <string name="weeks_n">%1$d wk</string>
+    <string name="streak_info">Streak counts weeks in a row where you did at least %1$d workouts.</string>
+    <string name="last_8_weeks">Workouts in the last 8 weeks</string>
+    <string name="exercise_progress">Exercise progress</string>
+    <string name="no_exercise_data">Log a few workouts to see your progress here.</string>
+    <string name="best">Best</string>
+    <string name="last">Last</string>
+    <string name="change">Change</string>
+
+    <!-- Settings -->
+    <string name="language">Language</string>
+    <string name="lang_system">Phone language</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="lang_en">English</string>
+    <string name="notifications">Notifications</string>
+    <string name="notif_permission_missing">Notification permission is off, so reminders cannot appear.</string>
+    <string name="grant_permission">Allow</string>
+    <string name="app_settings">App settings</string>
+    <string name="class_reminders">Before class</string>
+    <string name="minutes_before">%1$d min before</string>
+    <string name="deadline_reminders">Exams and homework</string>
+    <string name="days_before">%1$d days before</string>
+    <string name="deadline_reminder_info">You will be reminded %1$d days before and 1 day before at 09:00, and on the day at 08:00.</string>
+    <string name="workout_reminders">Workout days</string>
+    <string name="reminder_time">Reminder time</string>
+    <string name="send_test">Send a test notification</string>
+    <string name="test_title">Test notification</string>
+    <string name="test_text">Notifications are working.</string>
+    <string name="battery_tip">Samsung tip: if reminders arrive late, open App settings → Battery and choose \"Unrestricted\".</string>
+    <string name="pomodoro_settings">Pomodoro</string>
+    <string name="work_duration">Focus time</string>
+    <string name="break_duration">Break time</string>
+    <string name="backup">Backup</string>
+    <string name="backup_info">Your data is stored only on this phone. Export a backup now and then, especially before uninstalling the app.</string>
+    <string name="export_data">Export</string>
+    <string name="import_data">Import</string>
+    <string name="export_ok">Backup saved</string>
+    <string name="import_ok">Backup restored</string>
+    <string name="confirm_import">Importing replaces all current data in the app with the backup. Continue?</string>
+    <string name="version_line">Version %1$s</string>
+
+    <!-- Notifications -->
+    <string name="ch_classes">Class reminders</string>
+    <string name="ch_deadlines">Exams and homework</string>
+    <string name="ch_workout">Workout reminders</string>
+    <string name="ch_timer">Study timer</string>
+    <string name="notif_class_text">At %1$s · starts in %2$d min</string>
+    <string name="notif_class_text_room">At %1$s · %2$s · starts in %3$d min</string>
+    <string name="notif_deadline_today">It is today. Good luck!</string>
+    <string name="notif_deadline_tomorrow">It is tomorrow.</string>
+    <string name="notif_deadline_days">%1$d days left.</string>
+    <string name="notif_workout_title">Workout day</string>
+    <string name="notif_workout_text">You have a workout planned today.</string>
+    <string name="notif_work_done_title">Pomodoro done</string>
+    <string name="notif_work_done_text">Session saved. Time for a break.</string>
+    <string name="notif_break_done_title">Break is over</string>
+    <string name="notif_break_done_text">Ready for another pomodoro?</string>
+</resources>
